@@ -28,15 +28,6 @@ I love working with **Python, SQL, Power BI, Tableau** and building projects tha
 - **Databases**: MySQL, Oracle  
 - **Other Tools**: Git, GitHub  
 
----
-
-## 📊 GitHub Stats  
-![Nikesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YourGitHubUsername&layout=compact&theme=radical)  
-
-🏆 **GitHub Trophies**  
-![trophy](https://github-profile-trophy.vercel.app/?username=YourGitHubUsername&theme=onedark)  
 
 ---
 
